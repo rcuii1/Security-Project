@@ -7,9 +7,9 @@
     "start": "node app.js"
   },
   "dependencies": {
-    "express": "4.16.0",
-    "lodash": "4.17.15",
-    "minimist": "0.0.8",
-    "serialize-javascript": "2.1.1"
+    "express": "4.17.3",
+    "lodash": "4.17.17",
+    "minimist": "0.2.1",
+    "serialize-javascript": "6.0.2"
   }
 }
